@@ -1,0 +1,1 @@
+The purpose of this project is to produce a simple, yet powerful location sharing Android app that can be used in various cases.
